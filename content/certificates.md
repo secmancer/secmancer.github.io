@@ -6,7 +6,7 @@ title: Certificates
 - Issued in March 2023
 ## CompTIA Security+
 - Issued in September 2023
-- Expires in Septermber 2029
+- Expires in September 2029
 - Successfully renewed in August 2026!
 
 ## CCNA (Cisco Certified Network Associate)
@@ -16,7 +16,7 @@ title: Certificates
 # Additional Certifications
 ## SOC Summit 2026
 - Issued in March 2026
-- Issued from Antisyphon Training
+- Issued by Antisyphon Training
 ## Threat Hunting Summit 2026
 - Issued in June 2026
-- Issued from Antisyphon Training
+- Issued by Antisyphon Training

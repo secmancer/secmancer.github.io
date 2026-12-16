@@ -31,8 +31,8 @@ title: Experience
 - Summary:
 	- Lead the software team in developing the robot's code. 
 	- Work with the mechanical and electrical teams to ensure the robot is functional. 
-	- Manage our GitHub repo and deligate tasks to other software members.
-	- Also provide technician work to the robot during competitions.
+	- Manage our GitHub repo and delegate tasks to other software members.
+	- Also provide technical support to the robot during competitions.
 - Technologies Used:
 	- Git, GitHub, Linux, Java, Gradle, Python, HTML/CSS/JS
 ## Software Student
@@ -40,7 +40,7 @@ title: Experience
 - Summary:
 	- Program crucial aspects of the robot's code. 
 	- Work with the mechanical and electrical teams to ensure the robot is functional.
-	- Help with planning the our first dinner auction event. 
+	- Help with planning our first dinner auction event. 
 	- Member of the winning Chairman's Award team at the 2022 Central Valley Regional.
 - Technologies Used:
 	- Git, Gerrit, GitHub, Linux, C++, CMake, Gradle, Python, HTML/CSS/JS
