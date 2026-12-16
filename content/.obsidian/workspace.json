@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "27715e80cc022b28",
+        "id": "605ede93e4e076ce",
         "type": "tabs",
         "children": [
           {
-            "id": "313326181865180c",
+            "id": "f98c94936a5c6abf",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -181,14 +181,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "313326181865180c",
+  "active": "f98c94936a5c6abf",
   "lastOpenFiles": [
+    "index.md",
+    "projects.md",
+    "experience.md",
+    "certificates.md",
     "contact.md",
     "skills.md",
-    "index.md",
-    "experience.md",
-    "projects.md",
-    "certificates.md",
     "Hack The Box - Starting Point/htb-starting-point.md",
     "Hack The Box - Sherlocks/htb-sherlocks.md",
     "Hack The Box - Machines/htb-machines.md",
