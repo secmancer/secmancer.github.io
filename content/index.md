@@ -4,15 +4,19 @@ title: Home
 # Adan Silva - Cybersecurity Student
 ## Introduction
 
-My name is Adan Silva. I am an incoming student at California Polytechnic State University - San Luis Obispo, pursuing a BS in CS with a concentration in Data Privacy and Security.
+Welcome to my personal website!
 
-I currently work as a Jr. SOC Analyst student assistant for Cal Poly's ITS department, where I perform daily SOC tasks and related projects. I also intern for NGHTWLL Consulting LLC on the side.
+My name is Adan Silva. I am a student at California Polytechnic State University - San Luis Obispo, pursuing a BS in CS with a concentration in Data Privacy and Security. I am also someone diagnosed with autism, and I consider cybersecurity to be one of my few special interests that I love partaking in! Ultimately, I seek to join the professional cybersecurity workforce one day and serve as a role model for others that are similar to me!
+
+I currently work as a Jr. SOC Analyst Student Assistant for Cal Poly's ITS department, where I have been working in for almost 3 years (as of 12/21/26). I also intern for NGHTWLL Consulting LLC where I do various side projects.
 
 I have earned my CompTIA ITF+ and Security+, and I am working on earning my Cisco CCNA.
 
-Welcome to my personal website! Here, I share details about my portfolio and where I host my CTF writeups. Most of the time, I am using Hack The Box as my main CTF site. However, I plan to add writeups from other CTF sites, like TryHackMe. If you are interested, be sure to check them out!
+ This site is also where I am hosting my writeups of various CTF platforms I use. Currently, I am targeting both Hack The Box and TryHackMe, but may post other CTF writeups in addition to those ones.
 
-## CTF Writeups
+Thank you again for stopping by!
+
+## Writeups
 ### [Hack the Box: Machine Writeups](htb-machines.md)
 ### [Hack the Box: Sherlock Writeups](htb-sherlocks.md)
 ### [Hack the Box: Starting Point Writeups](htb-starting-point.md)

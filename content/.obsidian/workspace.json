@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "605ede93e4e076ce",
+        "id": "56902c2e87a53e46",
         "type": "tabs",
         "children": [
           {
-            "id": "f98c94936a5c6abf",
+            "id": "bc47b3f98af944c5",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "index.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "index"
             }
           }
         ]
@@ -181,13 +185,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "f98c94936a5c6abf",
+  "active": "bc47b3f98af944c5",
   "lastOpenFiles": [
-    "index.md",
     "projects.md",
+    "contact.md",
+    "index.md",
     "experience.md",
     "certificates.md",
-    "contact.md",
     "skills.md",
     "Hack The Box - Starting Point/htb-starting-point.md",
     "Hack The Box - Sherlocks/htb-sherlocks.md",
